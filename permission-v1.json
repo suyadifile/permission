@@ -1,0 +1,6 @@
+{
+  "schema_version": 1,
+  "date_input_format": "DD-MM-YYYY",
+  "date_storage_format": "YYYY-MM-DD",
+  "customers": []
+}
